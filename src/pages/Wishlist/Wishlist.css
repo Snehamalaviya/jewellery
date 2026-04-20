@@ -1,0 +1,11 @@
+.wishlist-page {
+  min-height: calc(100vh - 300px);
+  padding-top: 6rem;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}

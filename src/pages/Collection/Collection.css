@@ -1,0 +1,227 @@
+.collection-page {
+  padding-bottom: 6rem;
+  min-height: calc(100vh - 300px);
+}
+
+.collection-banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1599643478524-fb52445cbf92?auto=format&fit=crop&q=80&w=2000') center/cover;
+  height: 40vh;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 4rem;
+  margin-top: 5rem; /* account for navbar */
+}
+
+.collection-banner-content h1 {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  color: white;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.collection-banner-content p {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  color: var(--color-accent-gold);
+  letter-spacing: 1px;
+}
+
+.collection-layout {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+/* Sidebar Styles */
+.collection-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 100px;
+  /* stick while scrolling */
+  background-color: var(--color-primary-dark);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+}
+
+.filter-group {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--color-border-dark);
+  padding-bottom: 2rem;
+}
+
+.filter-group h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.filter-text-btn {
+  background: none;
+  border: none;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: #cccccc;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 0;
+  position: relative;
+}
+
+.filter-text-btn:hover {
+  color: white;
+}
+
+.filter-text-btn.active {
+  color: var(--color-accent-gold);
+  font-weight: 600;
+}
+
+.filter-text-btn.active::before {
+  content: '→';
+  position: absolute;
+  left: -25px;
+  color: var(--color-accent-gold);
+}
+
+.clear-filters-btn {
+  background: none;
+  border: 1px solid white;
+  padding: 0.8rem 1.5rem;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: white;
+}
+
+.clear-filters-btn:hover {
+  background-color: white;
+  color: var(--color-primary-dark);
+}
+
+/* Main Content Styles */
+.collection-main {
+  flex: 1;
+}
+
+.collection-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.results-count {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Sorting Dropdown */
+.sort-dropdown-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.sort-dropdown-container label {
+  font-family: var(--font-sans);
+  color: var(--color-text-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select-wrapper select {
+  appearance: none;
+  background-color: white;
+  border: 1px solid var(--color-border);
+  padding: 0.6rem 2.5rem 0.6rem 1rem;
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--color-text-dark);
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.select-wrapper select:focus {
+  border-color: var(--color-accent-gold);
+}
+
+.select-icon {
+  position: absolute;
+  right: 1rem;
+  pointer-events: none;
+  color: var(--color-text-muted);
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Animations removed to guarantee 100% visibility on React Router navigation */
+
+.no-results {
+  padding: 4rem;
+  text-align: center;
+  background-color: var(--color-bg-white);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--border-radius);
+  color: var(--color-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .collection-layout {
+    flex-direction: column;
+  }
+
+  .collection-sidebar {
+    width: 100%;
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .filter-group {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .clear-filters-btn {
+    width: auto;
+    align-self: flex-end;
+  }
+}

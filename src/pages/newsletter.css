@@ -1,0 +1,70 @@
+.newsletter {
+  background: #f2f2f2;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.small-text {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.newsletter h2 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 30px;
+}
+
+/* INPUT BOX */
+.newsletter-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 700px;
+  margin: auto;
+  border: 1px solid #999;
+  border-radius: 8px;
+  overflow: hidden;
+  background: grey;
+}
+
+/* INPUT */
+.newsletter-box input {
+  flex: 1;
+  padding: 18px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.newsletter-box button {
+  padding: 14px 30px;
+  background:grey;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.newsletter-box button:hover {
+  background: #dcdcdc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .newsletter h2 {
+    font-size: 22px;
+  }
+
+  .newsletter-box {
+    flex-direction: column;
+  }
+
+  .newsletter-box button {
+    width: 100%;
+  }
+}

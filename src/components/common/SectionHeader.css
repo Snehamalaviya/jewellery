@@ -1,0 +1,30 @@
+.section-header {
+  margin-bottom: var(--space-md);
+}
+
+.section-header.text-center {
+  text-align: center;
+}
+
+.section-subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--color-accent-gold);
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  font-weight: 400;
+}
+
+.text-light .section-title {
+  color: var(--color-text-light);
+}
+
+.text-dark .section-title {
+  color: var(--color-text-dark);
+}

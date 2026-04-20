@@ -1,0 +1,214 @@
+.custom-design-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+.custom-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 600px;
+  background-color: var(--color-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.floral-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/assets/luxury_floral_bg.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.3;
+  mix-blend-mode: luminosity;
+  pointer-events: none;
+  animation: slowPulse 10s infinite alternate;
+}
+
+@keyframes slowPulse {
+  0% { transform: scale(1); opacity: 0.2; }
+  100% { transform: scale(1.05); opacity: 0.4; }
+}
+
+.hero-text-box {
+  position: relative;
+  z-index: 10;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.custom-hero .hero-subtitle {
+  color: var(--color-accent-gold);
+  font-family: var(--font-sans);
+  letter-spacing: 4px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.custom-hero .hero-title {
+  color: var(--color-text-light);
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin-bottom: 1.5rem;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.custom-hero .hero-description {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--color-accent-gold);
+  border: 1px solid var(--color-accent-gold);
+}
+.btn-outline-gold:hover {
+  background: var(--color-accent-gold);
+  color: var(--color-primary-dark);
+}
+
+.section-header {
+  margin-bottom: 4rem;
+}
+
+.section-header p {
+  color: var(--color-accent-gold);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.process-card {
+  background: var(--color-bg-white);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.process-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--color-accent-gold);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(201, 160, 99, 0.15);
+  border-color: rgba(201, 160, 99, 0.3);
+}
+
+.process-card:hover::before {
+  transform: scaleX(1);
+}
+
+.step-number {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--color-accent-gold);
+  opacity: 0.5;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.process-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.process-card p {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.custom-form-section {
+  padding: 6rem 0;
+  background-color: var(--color-primary-dark);
+  position: relative;
+}
+
+.form-container-inner {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.form-image-side {
+  flex: 1;
+}
+
+.sketch-image {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  border: 1px solid rgba(201, 160, 99, 0.3);
+}
+
+.form-content-side {
+  flex: 1;
+}
+
+.glass-form-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 3rem;
+  border-radius: 12px;
+  color: var(--color-text-light);
+}
+
+.glass-form-card h2 {
+  color: var(--color-accent-gold);
+  margin-bottom: 0.5rem;
+}
+
+.glass-form-card p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 2rem;
+}
+
+.glass-form-card .form-group label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.glass-form-card input, .glass-form-card textarea {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.glass-form-card input:focus, .glass-form-card textarea:focus {
+  border-color: var(--color-accent-gold);
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 992px) {
+  .form-container-inner {
+    flex-direction: column;
+  }
+}

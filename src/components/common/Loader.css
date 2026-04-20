@@ -1,0 +1,18 @@
+.luxury-loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  width: 100%;
+  gap: 1.5rem;
+  background-color: var(--color-bg-light);
+}
+
+.luxury-loader-container p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: var(--color-primary-dark);
+}
